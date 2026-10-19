@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import "./globals.css";
 import StoreProvider from "@/app/StoreProvider";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Find the Matches",

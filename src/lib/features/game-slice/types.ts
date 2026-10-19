@@ -1,4 +1,4 @@
-import { Card } from "@/types/types";
+import type { Card } from "@/types/types";
 import cardsAdapter from "@/utils/cardsAdapter";
 
 export interface CardOpenings {

@@ -39,6 +39,6 @@ input:checked + .switch-icon {
 
 @media (width < 500px) {
   .theme-switcher {
-    transform: scale(0.8)
+    transform: scale(0.8);
   }
 }

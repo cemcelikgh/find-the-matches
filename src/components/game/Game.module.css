@@ -6,3 +6,9 @@
   gap: 10rem;
   position: relative;
 }
+
+@media (width < 500px) {
+  .game {
+    margin-top: 15rem;
+  }
+}

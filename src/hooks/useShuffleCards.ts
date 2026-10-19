@@ -1,6 +1,6 @@
 'use client';
 
-import { Card, Fruits } from "@/types/types";
+import type { Card, Fruits } from "@/types/types";
 import { nanoid } from "@reduxjs/toolkit";
 import { selectResetTrigger, setCards }
   from "@/lib/features/game-slice/gameSlice";
@@ -33,7 +33,7 @@ function useShuffleCards() {
   const dispatch = useAppDispatch();
 
   useEffect(() => {
-    const shuffledFruits = shuffleFruits([...fruits]);
+    const shuffledFruits = shuffleFruits(fruits);
     const cards = generateCards(shuffledFruits);
     const cardsInitialShape = cardsAdapter.getInitialState();
     const cardsState = cardsAdapter.setAll(cardsInitialShape, cards);

@@ -4,9 +4,9 @@ export type Theme = 'light' | 'dark';
 
 type Fruit = typeof fruits[number];
 
-export type Fruits = Fruit[];
+export type Fruits = readonly Fruit[];
 
-type Border =  'gray-border' | 'yellow-border' | 'red-border' | 'green-border';
+type Border = 'gray-border' | 'yellow-border' | 'red-border' | 'green-border';
 
 export interface Card {
   fruitName: Fruit;

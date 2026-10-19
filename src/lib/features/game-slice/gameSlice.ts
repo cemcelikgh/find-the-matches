@@ -1,7 +1,8 @@
-import { AppDispatch, RootState } from "@/lib/store";
-import { Card } from "@/types/types";
-import { CardOpenings, Controls, InitialState, Score } from './types';
-import { createSlice, EntityState, PayloadAction } from "@reduxjs/toolkit";
+import type { AppDispatch, RootState } from "@/lib/store";
+import type { Card } from "@/types/types";
+import type { CardOpenings, Controls, InitialState, Score } from './types';
+import type { PayloadAction } from "@reduxjs/toolkit";
+import { createSlice, EntityState } from "@reduxjs/toolkit";
 import cardsAdapter from '@/utils/cardsAdapter';
 
 const initialCardOpenings: CardOpenings = {
@@ -113,7 +114,7 @@ export function openCard(id: string) {
 }
 
 export const selectIds = (state: RootState) => state.game.cards.ids;
-export const selectCard = (id: string) => ( (state: RootState) => state.game.cards.entities[id] );
+export const selectCard = (id: string) => (state: RootState) => state.game.cards.entities[id];
 export const selectScore = (state: RootState) => state.game.score.score;
 export const selectMatchNumber = (state: RootState) => state.game.score.matchNumber;
 export const selectResetTrigger = (state: RootState) => state.game.controls.resetTrigger;

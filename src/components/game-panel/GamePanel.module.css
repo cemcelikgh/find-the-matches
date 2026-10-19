@@ -1,4 +1,5 @@
 .game-panel {
+  margin-top: 20rem;
   padding: 8rem;
   border: var(--border);
   border-radius: 5rem;
@@ -25,6 +26,7 @@
 
 @media (width < 500px) {
   .game-panel {
+    margin-top: 15rem;
     padding: 4rem;
   }
   .new-game-btn {

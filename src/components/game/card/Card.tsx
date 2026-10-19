@@ -17,7 +17,7 @@ function Card({ id }: { id: string }) {
   return (
     <div
       className={styles.card}
-      onClick={ () => { dispatch(openCard(id)) } }
+      onClick={() => { dispatch(openCard(id)) }}
     >
       <Image
         src={`/border-images/${theme}-${card.border}.png`}

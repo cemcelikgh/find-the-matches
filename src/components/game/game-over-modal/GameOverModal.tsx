@@ -16,7 +16,7 @@ function GameOverModal() {
       <div>
         Your Score: {score}
       </div>
-      <div onClick={ () => dispatch(resetGame()) }>
+      <div onClick={() => dispatch(resetGame())}>
         Play Again
       </div>
     </div>

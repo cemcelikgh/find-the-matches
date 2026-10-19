@@ -1,7 +1,7 @@
 'use client';
 
+import type { Theme } from '@/types/types';
 import { setTheme } from '@/lib/features/themeSlice';
-import { Theme } from '@/types/types';
 import { useAppDispatch } from '@/lib/hooks';
 import { useEffect, useRef, useState } from 'react';
 import DisplaySolid from './icons/DisplaySolid';
@@ -12,9 +12,10 @@ import styles from './ThemeSelector.module.css';
 function ThemeSelector() {
 
   const [check, setCheck] = useState([false, false, true]);
-  const isSystemTheme = check[1];
   const prefersColorSchemeRef = useRef<Theme>(null);
   const dispatch = useAppDispatch();
+
+  const isSystemTheme = check[1];
 
   useEffect(() => {
 
